@@ -1,13 +1,13 @@
 ## Hi there 👋
 
-I'm Mason Erickson, a Computer Science student at Georgia Tech and an incoming z/OS Intern at IBM
+I am Mason Erickson, a Computer Science student at Georgia Tech and an incoming z/OS Intern at IBM 👁️🐝Ⓜ️
 
 I design and build whatever things come to mind, especially apps that solve real problems for people.
 
 My main tech stack is **React, JavaScript, TypeScript, Tailwind CSS, Node.js, Express, and PostgreSQL/Supabase**. Some of my favorite tools include Git, Vite, Vercel, and the classic pen and paper 😄.
 
 ### 📚 Currently Learning
-C, C++, & Python
+C & Python
 
 ### 📫 Connect With Me
 [LinkedIn](https://www.linkedin.com/in/mason-erickson-6ba997349/)
