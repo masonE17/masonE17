@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I am Mason Erickson, a Computer Science major at Georgia Tech and an incoming z/OS Intern at IBM 👁️🐝Ⓜ️
+I am Mason Erickson, a Computer Science major at Georgia Tech and incoming at IBM 👁️🐝Ⓜ️
 
 I design and build whatever things come to mind, especially apps that solve real problems for people.
 
